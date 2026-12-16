@@ -3,7 +3,7 @@
   "A-multi|Google Voos": {
    "id": "A-multi",
    "fonte": "Google Voos",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "multi",
    "janela": "A",
    "rotulo": "Janela 1, GRU→PEK 11/10 + HKG→GRU 19/10",
@@ -42,7 +42,7 @@
   "B-multi|Google Voos": {
    "id": "B-multi",
    "fonte": "Google Voos",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "multi",
    "janela": "B",
    "rotulo": "Janela 2, GRU→PEK 18/10 + HKG→GRU 26/10",
@@ -60,17 +60,17 @@
    ],
    "fechada": false,
    "melhor": {
-    "preco": 10613,
-    "cia": "LATAM, Air China",
+    "preco": 9836,
+    "cia": "KLM",
     "escalas": 1,
     "conexoes": [
-     "Aeroporto de Frankfurt (FRA)"
+     "Aeroporto de Amesterdão Schiphol (AMS)"
     ],
-    "duracaoMin": 1470,
+    "duracaoMin": 1450,
     "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
    },
    "descartados": 0,
-   "total": 5,
+   "total": 9,
    "insights": {
     "menorGoogle": null,
     "nivel": null,
@@ -81,7 +81,7 @@
   "C-multi|Google Voos": {
    "id": "C-multi",
    "fonte": "Google Voos",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "multi",
    "janela": "C",
    "rotulo": "Janela 3, GRU→PEK 25/10 + HKG→GRU 02/11",
@@ -137,7 +137,7 @@
    ],
    "fechada": true,
    "abre": "2026-12-22",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "melhorJa": null
   },
   "D-flex_2027-11-07_2027-11-16|Google Voos": {
@@ -252,7 +252,7 @@
   "A-pek|Aviasales": {
    "id": "A-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "A",
    "rotulo": "Janela 1, São Paulo⇄Pequim",
@@ -274,7 +274,7 @@
   "A-hkg|Aviasales": {
    "id": "A-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "A",
    "rotulo": "Janela 1, São Paulo⇄Hong Kong",
@@ -296,7 +296,7 @@
   "A-the|Aviasales": {
    "id": "A-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "the",
    "janela": "A",
    "rotulo": "Janela 1, THE⇄São Paulo",
@@ -318,7 +318,7 @@
   "B-pek|Aviasales": {
    "id": "B-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "B",
    "rotulo": "Janela 2, São Paulo⇄Pequim",
@@ -340,7 +340,7 @@
   "B-hkg|Aviasales": {
    "id": "B-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "B",
    "rotulo": "Janela 2, São Paulo⇄Hong Kong",
@@ -362,7 +362,7 @@
   "B-the|Aviasales": {
    "id": "B-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "the",
    "janela": "B",
    "rotulo": "Janela 2, THE⇄São Paulo",
@@ -384,7 +384,7 @@
   "C-pek|Aviasales": {
    "id": "C-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "C",
    "rotulo": "Janela 3, São Paulo⇄Pequim",
@@ -406,7 +406,7 @@
   "C-hkg|Aviasales": {
    "id": "C-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "C",
    "rotulo": "Janela 3, São Paulo⇄Hong Kong",
@@ -428,7 +428,7 @@
   "C-the|Aviasales": {
    "id": "C-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "the",
    "janela": "C",
    "rotulo": "Janela 3, THE⇄São Paulo",
@@ -450,7 +450,7 @@
   "D-pek|Aviasales": {
    "id": "D-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "D",
    "rotulo": "Janela 4, São Paulo⇄Pequim",
@@ -472,7 +472,7 @@
   "D-hkg|Aviasales": {
    "id": "D-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "D",
    "rotulo": "Janela 4, São Paulo⇄Hong Kong",
@@ -494,7 +494,7 @@
   "D-the|Aviasales": {
    "id": "D-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "the",
    "janela": "D",
    "rotulo": "Janela 4, THE⇄São Paulo",
@@ -809,7 +809,7 @@
    ],
    "fechada": true,
    "abre": "2026-12-24",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "melhorJa": null
   },
   "D-hkg|Google Voos": {
@@ -1189,7 +1189,7 @@
   "A-flex_2027-10-09_2027-10-19|Google Voos": {
    "id": "A-flex_2027-10-09_2027-10-19",
    "fonte": "Google Voos",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "flex",
    "janela": "A",
    "rotulo": "Janela 1 com datas próximas, GRU→PEK 09/10 + HKG→GRU 19/10",
@@ -1228,7 +1228,7 @@
   "A-flex_2027-10-11_2027-10-21|Google Voos": {
    "id": "A-flex_2027-10-11_2027-10-21",
    "fonte": "Google Voos",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "flex",
    "janela": "A",
    "rotulo": "Janela 1 com datas próximas, GRU→PEK 11/10 + HKG→GRU 21/10",
@@ -1267,7 +1267,7 @@
   "B-hkg|Google Voos": {
    "id": "B-hkg",
    "fonte": "Google Voos",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "tipo": "ref",
    "janela": "B",
    "rotulo": "Janela 2, GRU⇄HKG (referência)",
@@ -1285,7 +1285,7 @@
    ],
    "fechada": false,
    "melhor": {
-    "preco": 9622,
+    "preco": 9652,
     "cia": "Lufthansa, Cathay Pacific",
     "escalas": 1,
     "conexoes": [
@@ -1295,7 +1295,7 @@
     "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
    },
    "descartados": 0,
-   "total": 10,
+   "total": 11,
    "insights": {
     "menorGoogle": null,
     "nivel": null,
@@ -2076,7 +2076,7 @@
    },
    {
     "d": "2026-12-16",
-    "p": 10613
+    "p": 9836
    }
   ],
   "B-flex_2027-10-18_2027-10-25|Google Voos": [
@@ -2192,7 +2192,7 @@
    },
    {
     "d": "2026-12-16",
-    "p": 9622
+    "p": 9652
    }
   ],
   "C-hkg|Google Voos": [
@@ -2216,7 +2216,7 @@
   "SAO-BJS-2027-10": {
    "rota": "São Paulo⇄Pequim",
    "mes": "2027-10",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "itens": [
     {
      "preco": 9131,
@@ -2241,24 +2241,24 @@
   "SAO-BJS-2027-11": {
    "rota": "São Paulo⇄Pequim",
    "mes": "2027-11",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "itens": []
   },
   "SAO-HKG-2027-10": {
    "rota": "São Paulo⇄Hong Kong",
    "mes": "2027-10",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "itens": []
   },
   "SAO-HKG-2027-11": {
    "rota": "São Paulo⇄Hong Kong",
    "mes": "2027-11",
-   "quando": "2026-12-16T04:45:38.559Z",
+   "quando": "2026-12-16T19:55:42.074Z",
    "itens": []
   }
  },
- "atualizado": "2026-12-16T04:45:38.559Z",
- "cotaGoogle": 202,
+ "atualizado": "2026-12-16T19:55:42.074Z",
+ "cotaGoogle": 196,
  "config": {
   "tetoPrincipal": 8000,
   "tetoThe": 1300,
@@ -2310,15 +2310,15 @@
  },
  "log": [
   "Janela 1, GRU→PEK 11/10 + HKG→GRU 19/10: R$ 10.613.",
-  "Janela 2, GRU→PEK 18/10 + HKG→GRU 26/10: R$ 10.613.",
+  "Janela 2, GRU→PEK 18/10 + HKG→GRU 26/10: R$ 9.836.",
   "Janela 3, GRU→PEK 25/10 + HKG→GRU 02/11: R$ 10.601.",
   "Janela 1 com datas próximas, GRU→PEK 09/10 + HKG→GRU 19/10: R$ 10.613.",
   "Janela 1 com datas próximas, GRU→PEK 11/10 + HKG→GRU 21/10: R$ 10.613.",
-  "Janela 2, GRU⇄HKG (referência): R$ 9.622.",
+  "Janela 2, GRU⇄HKG (referência): R$ 9.652.",
   "Aviasales conectada. São Paulo⇄Pequim saindo em 2027-01: a partir de R$ 8.560."
  ],
  "aviasalesTeste": {
-  "quando": "2026-12-16T04:45:38.559Z",
+  "quando": "2026-12-16T19:55:42.074Z",
   "ok": true,
   "exemplo": "São Paulo⇄Pequim saindo em 2027-01: a partir de R$ 8.560"
  }
