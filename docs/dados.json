@@ -3,7 +3,7 @@
   "A-multi|Google Voos": {
    "id": "A-multi",
    "fonte": "Google Voos",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "multi",
    "janela": "A",
    "rotulo": "Janela 1, GRU→PEK 11/10 + HKG→GRU 19/10",
@@ -31,7 +31,7 @@
     "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
    },
    "descartados": 0,
-   "total": 10,
+   "total": 9,
    "insights": {
     "menorGoogle": null,
     "nivel": null,
@@ -42,7 +42,7 @@
   "B-multi|Google Voos": {
    "id": "B-multi",
    "fonte": "Google Voos",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "multi",
    "janela": "B",
    "rotulo": "Janela 2, GRU→PEK 18/10 + HKG→GRU 26/10",
@@ -81,7 +81,7 @@
   "C-multi|Google Voos": {
    "id": "C-multi",
    "fonte": "Google Voos",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "multi",
    "janela": "C",
    "rotulo": "Janela 3, GRU→PEK 25/10 + HKG→GRU 02/11",
@@ -137,7 +137,7 @@
    ],
    "fechada": true,
    "abre": "2026-12-22",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "melhorJa": null
   },
   "D-flex_2027-11-07_2027-11-16|Google Voos": {
@@ -189,7 +189,7 @@
   "A-the|Google Voos": {
    "id": "A-the",
    "fonte": "Google Voos",
-   "quando": "2026-12-17T16:36:48.046Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "the",
    "janela": "A",
    "rotulo": "Janela 1, THE⇄GRU 10/10 e 21/10",
@@ -207,14 +207,14 @@
    ],
    "fechada": false,
    "melhor": {
-    "preco": 1307,
+    "preco": 1472,
     "cia": "Gol",
     "escalas": 2,
     "conexoes": [
      "Aeroporto Internacional de Brasília - Presidente Juscelino Kubitschek (BSB)",
-     "Aeroporto Internacional de João Pessoa - Presidente Castro Pinto (JPA)"
+     "Aeroporto Internacional de Salvador Luís Eduardo Magalhães (SSA)"
     ],
-    "duracaoMin": 650,
+    "duracaoMin": 625,
     "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
    },
    "descartados": 0,
@@ -268,7 +268,7 @@
   "A-pek|Aviasales": {
    "id": "A-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "A",
    "rotulo": "Janela 1, São Paulo⇄Pequim",
@@ -290,7 +290,7 @@
   "A-hkg|Aviasales": {
    "id": "A-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "A",
    "rotulo": "Janela 1, São Paulo⇄Hong Kong",
@@ -312,7 +312,7 @@
   "A-the|Aviasales": {
    "id": "A-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "the",
    "janela": "A",
    "rotulo": "Janela 1, THE⇄São Paulo",
@@ -334,7 +334,7 @@
   "B-pek|Aviasales": {
    "id": "B-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "B",
    "rotulo": "Janela 2, São Paulo⇄Pequim",
@@ -356,7 +356,7 @@
   "B-hkg|Aviasales": {
    "id": "B-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "B",
    "rotulo": "Janela 2, São Paulo⇄Hong Kong",
@@ -378,7 +378,7 @@
   "B-the|Aviasales": {
    "id": "B-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "the",
    "janela": "B",
    "rotulo": "Janela 2, THE⇄São Paulo",
@@ -400,7 +400,7 @@
   "C-pek|Aviasales": {
    "id": "C-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "C",
    "rotulo": "Janela 3, São Paulo⇄Pequim",
@@ -422,7 +422,7 @@
   "C-hkg|Aviasales": {
    "id": "C-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "C",
    "rotulo": "Janela 3, São Paulo⇄Hong Kong",
@@ -444,7 +444,7 @@
   "C-the|Aviasales": {
    "id": "C-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "the",
    "janela": "C",
    "rotulo": "Janela 3, THE⇄São Paulo",
@@ -466,7 +466,7 @@
   "D-pek|Aviasales": {
    "id": "D-pek",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "D",
    "rotulo": "Janela 4, São Paulo⇄Pequim",
@@ -488,7 +488,7 @@
   "D-hkg|Aviasales": {
    "id": "D-hkg",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "D",
    "rotulo": "Janela 4, São Paulo⇄Hong Kong",
@@ -510,7 +510,7 @@
   "D-the|Aviasales": {
    "id": "D-the",
    "fonte": "Aviasales",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "the",
    "janela": "D",
    "rotulo": "Janela 4, THE⇄São Paulo",
@@ -930,7 +930,7 @@
   "A-pek|Google Voos": {
    "id": "A-pek",
    "fonte": "Google Voos",
-   "quando": "2026-12-13T02:01:54.022Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "ref",
    "janela": "A",
    "rotulo": "Janela 1, GRU⇄PEK (referência)",
@@ -948,23 +948,23 @@
    ],
    "fechada": false,
    "melhor": {
-    "preco": 9222,
+    "preco": 9128,
     "cia": "Emirates",
     "escalas": 1,
     "conexoes": [
      "Dubai International Airport (DXB)"
     ],
-    "duracaoMin": 1610,
+    "duracaoMin": 2025,
     "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
    },
    "descartados": 0,
-   "total": 10,
+   "total": 11,
    "insights": {
     "menorGoogle": null,
     "nivel": null,
     "faixaTipica": null
    },
-   "melhorJa": 9143
+   "melhorJa": 9128
   },
   "A-flex_2027-10-11_2027-10-18|Google Voos": {
    "id": "A-flex_2027-10-11_2027-10-18",
@@ -1632,6 +1632,7 @@
   "C-flex_2027-10-24_2027-11-02|Google Voos": {
    "id": "C-flex_2027-10-24_2027-11-02",
    "fonte": "Google Voos",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "flex",
    "janela": "C",
    "rotulo": "Janela 3 com datas próximas, GRU→PEK 24/10 + HKG→GRU 02/11",
@@ -1647,14 +1648,30 @@
      "GRU"
     ]
    ],
-   "fechada": true,
-   "abre": "2026-12-08",
-   "quando": "2026-12-05T18:47:45.650Z",
-   "melhorJa": null
+   "fechada": false,
+   "melhor": {
+    "preco": 9663,
+    "cia": "KLM",
+    "escalas": 1,
+    "conexoes": [
+     "Aeroporto de Amesterdão Schiphol (AMS)"
+    ],
+    "duracaoMin": 1450,
+    "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
+   },
+   "descartados": 0,
+   "total": 8,
+   "insights": {
+    "menorGoogle": null,
+    "nivel": null,
+    "faixaTipica": null
+   },
+   "melhorJa": 9663
   },
   "C-flex_2027-10-26_2027-11-02|Google Voos": {
    "id": "C-flex_2027-10-26_2027-11-02",
    "fonte": "Google Voos",
+   "quando": "2026-12-21T19:49:27.949Z",
    "tipo": "flex",
    "janela": "C",
    "rotulo": "Janela 3 com datas próximas, GRU→PEK 26/10 + HKG→GRU 02/11",
@@ -1670,10 +1687,25 @@
      "GRU"
     ]
    ],
-   "fechada": true,
-   "abre": "2026-12-08",
-   "quando": "2026-12-05T18:47:45.650Z",
-   "melhorJa": null
+   "fechada": false,
+   "melhor": {
+    "preco": 10088,
+    "cia": "Emirates",
+    "escalas": 1,
+    "conexoes": [
+     "Dubai International Airport (DXB)"
+    ],
+    "duracaoMin": 1610,
+    "aviso": "Volta já filtrada pelo Google, mas confira as conexões da volta antes de comprar."
+   },
+   "descartados": 0,
+   "total": 11,
+   "insights": {
+    "menorGoogle": null,
+    "nivel": null,
+    "faixaTipica": null
+   },
+   "melhorJa": 10088
   },
   "C-flex_2027-10-25_2027-11-01|Google Voos": {
    "id": "C-flex_2027-10-25_2027-11-01",
@@ -1959,6 +1991,10 @@
    {
     "d": "2026-12-20",
     "p": 9551
+   },
+   {
+    "d": "2026-12-21",
+    "p": 9551
    }
   ],
   "A-flex_2027-10-10_2027-10-19|Google Voos": [
@@ -1997,6 +2033,10 @@
    {
     "d": "2026-12-17",
     "p": 1307
+   },
+   {
+    "d": "2026-12-21",
+    "p": 1472
    }
   ],
   "A-pek|Google Voos": [
@@ -2011,6 +2051,10 @@
    {
     "d": "2026-12-13",
     "p": 9222
+   },
+   {
+    "d": "2026-12-21",
+    "p": 9128
    }
   ],
   "A-flex_2027-10-11_2027-10-18|Google Voos": [
@@ -2159,6 +2203,10 @@
    {
     "d": "2026-12-20",
     "p": 10245
+   },
+   {
+    "d": "2026-12-21",
+    "p": 10245
    }
   ],
   "B-flex_2027-10-18_2027-10-25|Google Voos": [
@@ -2303,6 +2351,10 @@
    {
     "d": "2026-12-20",
     "p": 9663
+   },
+   {
+    "d": "2026-12-21",
+    "p": 9663
    }
   ],
   "C-flex_2027-10-23_2027-11-02|Google Voos": [
@@ -2362,29 +2414,31 @@
     "d": "2026-12-17",
     "p": 9038
    }
+  ],
+  "C-flex_2027-10-24_2027-11-02|Google Voos": [
+   {
+    "d": "2026-12-21",
+    "p": 9663
+   }
+  ],
+  "C-flex_2027-10-26_2027-11-02|Google Voos": [
+   {
+    "d": "2026-12-21",
+    "p": 10088
+   }
   ]
  },
  "datasBaratas": {
   "SAO-BJS-2027-10": {
    "rota": "São Paulo⇄Pequim",
    "mes": "2027-10",
-   "quando": "2026-12-20T15:42:04.921Z",
-   "itens": [
-    {
-     "preco": 9131,
-     "cia": "LA",
-     "escalas": 2,
-     "ida": "2027-10-01",
-     "volta": "2027-10-04",
-     "link": "https://www.aviasales.com/search/SAO0110BJS04101?t=HU18223785001822569000002515GRUMEXPEK18226818001822801200002650PEKMEXGRU_5fc92242622fddddb86a8be7e656dc03_131632&search_date=14122026&expected_price_uuid=01a274cf-7711-8031-2213-8ec9a64db8cf&static_fare_key=TY%7CP0%7CH1%7CL1_2_46%7CCH0%7CR0%7CTBC1&itinerary_key=pJ1DRcKKUd7GVQrAvz9jHg&expected_price_source=share&expected_price_currency=brl&expected_price=9131",
-     "aviso": "A Aviasales não informa onde são as conexões: confira se nenhuma passa por EUA, Canadá, México, Austrália ou Nova Zelândia."
-    }
-   ]
+   "quando": "2026-12-21T19:49:27.949Z",
+   "itens": []
   },
   "SAO-BJS-2027-11": {
    "rota": "São Paulo⇄Pequim",
    "mes": "2027-11",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "itens": [
     {
      "preco": 9067,
@@ -2400,18 +2454,18 @@
   "SAO-HKG-2027-10": {
    "rota": "São Paulo⇄Hong Kong",
    "mes": "2027-10",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "itens": []
   },
   "SAO-HKG-2027-11": {
    "rota": "São Paulo⇄Hong Kong",
    "mes": "2027-11",
-   "quando": "2026-12-20T15:42:04.921Z",
+   "quando": "2026-12-21T19:49:27.949Z",
    "itens": []
   }
  },
- "atualizado": "2026-12-20T15:42:04.921Z",
- "cotaGoogle": 171,
+ "atualizado": "2026-12-21T19:49:27.949Z",
+ "cotaGoogle": 164,
  "config": {
   "tetoPrincipal": 8000,
   "tetoThe": 1300,
@@ -2465,13 +2519,15 @@
   "Janela 1, GRU→PEK 11/10 + HKG→GRU 19/10: R$ 9.551.",
   "Janela 2, GRU→PEK 18/10 + HKG→GRU 26/10: R$ 10.245.",
   "Janela 3, GRU→PEK 25/10 + HKG→GRU 02/11: R$ 9.663.",
-  "Janela 2 com datas próximas, GRU→PEK 16/10 + HKG→GRU 26/10: R$ 10.372.",
-  "Janela 2 com datas próximas, GRU→PEK 18/10 + HKG→GRU 28/10: R$ 10.129.",
-  "Aviasales conectada. São Paulo⇄Pequim saindo em 2027-01: a partir de R$ 8.560."
+  "Janela 3 com datas próximas, GRU→PEK 24/10 + HKG→GRU 02/11: R$ 9.663.",
+  "Janela 3 com datas próximas, GRU→PEK 26/10 + HKG→GRU 02/11: R$ 10.088.",
+  "Janela 1, THE⇄GRU 10/10 e 21/10: R$ 1.472.",
+  "Janela 1, GRU⇄PEK (referência): R$ 9.128.",
+  "Aviasales conectada. São Paulo⇄Pequim saindo em 2027-01: a partir de R$ 8.525."
  ],
  "aviasalesTeste": {
-  "quando": "2026-12-20T15:42:04.921Z",
+  "quando": "2026-12-21T19:49:27.949Z",
   "ok": true,
-  "exemplo": "São Paulo⇄Pequim saindo em 2027-01: a partir de R$ 8.560"
+  "exemplo": "São Paulo⇄Pequim saindo em 2027-01: a partir de R$ 8.525"
  }
 }
